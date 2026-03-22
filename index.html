@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NΞON — Redefine Your Style</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Bebas Neue (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ─── LOADER ─────────────────────────────────────────────── -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-logo">NΞON</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ─── CURSOR ────────────────────────────────────────────── -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- ─── NAVBAR ────────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#">NΞO<span>N</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#categories" class="nav-link">Shop</a></li>
+        <li><a href="#new-arrivals" class="nav-link">New</a></li>
+        <li><a href="#products" class="nav-link">All</a></li>
+        <li><a href="#footer" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Search toggle -->
+        <button class="icon-btn" id="search-toggle" aria-label="Search">
+          <i class="fa fa-search"></i>
+        </button>
+        <!-- Dark/Light mode -->
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fa fa-moon"></i>
+        </button>
+        <!-- Cart -->
+        <button class="icon-btn cart-btn" id="cart-btn" aria-label="Cart">
+          <i class="fa fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <!-- Hamburger -->
+        <button class="icon-btn hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Inline search bar -->
+    <div class="search-bar-wrap" id="search-bar-wrap">
+      <input type="text" id="search-input" placeholder="Search styles, brands…" autocomplete="off" />
+      <button id="search-close"><i class="fa fa-times"></i></button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav drawer -->
+  <div class="mobile-nav" id="mobile-nav">
+    <ul>
+      <li><a href="#home" class="mob-link">Home</a></li>
+      <li><a href="#categories" class="mob-link">Shop</a></li>
+      <li><a href="#new-arrivals" class="mob-link">New Arrivals</a></li>
+      <li><a href="#products" class="mob-link">All Products</a></li>
+      <li><a href="#footer" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ─── HERO ──────────────────────────────────────────────── -->
+  <section id="home" class="hero">
+    <!-- Animated particles canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">SS 2026 Collection</p>
+      <h1 class="hero-headline">
+        <span class="line" data-text="REDEFINE">REDEFINE</span>
+        <span class="line accent-line" data-text="YOUR STYLE">YOUR STYLE</span>
+      </h1>
+      <p class="hero-sub reveal-up">Wear the future. Own the moment.</p>
+      <div class="hero-cta reveal-up">
+        <a href="#products" class="btn btn-primary">Shop Now <i class="fa fa-arrow-right"></i></a>
+        <a href="#new-arrivals" class="btn btn-ghost">New Arrivals</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── MARQUEE ───────────────────────────────────────────── -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>MEN</span><span class="dot">✦</span>
+      <span>WOMEN</span><span class="dot">✦</span>
+      <span>KIDS</span><span class="dot">✦</span>
+      <span>NEW ARRIVALS</span><span class="dot">✦</span>
+      <span>FREE SHIPPING</span><span class="dot">✦</span>
+      <span>NΞON 2026</span><span class="dot">✦</span>
+      <!-- duplicate for seamless loop -->
+      <span>MEN</span><span class="dot">✦</span>
+      <span>WOMEN</span><span class="dot">✦</span>
+      <span>KIDS</span><span class="dot">✦</span>
+      <span>NEW ARRIVALS</span><span class="dot">✦</span>
+      <span>FREE SHIPPING</span><span class="dot">✦</span>
+      <span>NΞON 2026</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ─── CATEGORIES ────────────────────────────────────────── -->
+  <section id="categories" class="categories section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Browse</span>
+        <h2>Shop by <span class="glow-text">Category</span></h2>
+      </div>
+
+      <div class="cat-grid">
+        <div class="cat-card reveal-up" data-filter="men">
+          <div class="cat-img" style="background-image:url('https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=800&q=80')"></div>
+          <div class="cat-overlay">
+            <h3>Men</h3>
+            <p>Sharp. Bold. Fearless.</p>
+            <button class="cat-btn" data-filter="men">Explore →</button>
+          </div>
+        </div>
+        <div class="cat-card reveal-up" data-filter="women">
+          <div class="cat-img" style="background-image:url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80')"></div>
+          <div class="cat-overlay">
+            <h3>Women</h3>
+            <p>Elegant. Fierce. Iconic.</p>
+            <button class="cat-btn" data-filter="women">Explore →</button>
+          </div>
+        </div>
+        <div class="cat-card reveal-up" data-filter="kids">
+          <div class="cat-img" style="background-image:url('https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=800&q=80')"></div>
+          <div class="cat-overlay">
+            <h3>Kids</h3>
+            <p>Playful. Vibrant. Free.</p>
+            <button class="cat-btn" data-filter="kids">Explore →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── NEW ARRIVALS CAROUSEL ─────────────────────────────── -->
+  <section id="new-arrivals" class="new-arrivals section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Fresh Drop</span>
+        <h2>New <span class="glow-text">Arrivals</span></h2>
+      </div>
+
+      <div class="carousel-wrap">
+        <button class="carousel-arrow left" id="car-prev"><i class="fa fa-chevron-left"></i></button>
+        <div class="carousel-viewport" id="carousel-viewport">
+          <div class="carousel-track" id="carousel-track">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+        <button class="carousel-arrow right" id="car-next"><i class="fa fa-chevron-right"></i></button>
+      </div>
+      <div class="carousel-dots" id="carousel-dots"></div>
+    </div>
+  </section>
+
+  <!-- ─── PRODUCTS ──────────────────────────────────────────── -->
+  <section id="products" class="products-section section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Collection</span>
+        <h2>All <span class="glow-text">Products</span></h2>
+      </div>
+
+      <!-- Filter bar -->
+      <div class="filter-bar reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="men">Men</button>
+        <button class="filter-btn" data-filter="women">Women</button>
+        <button class="filter-btn" data-filter="kids">Kids</button>
+      </div>
+
+      <!-- Product grid -->
+      <div class="product-grid" id="product-grid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── QUICK VIEW MODAL ──────────────────────────────────── -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-box" id="modal-box">
+      <button class="modal-close" id="modal-close"><i class="fa fa-times"></i></button>
+      <div class="modal-body" id="modal-body">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── CART PANEL ────────────────────────────────────────── -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="cart-close"><i class="fa fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total-price">₹0</span>
+      </div>
+      <button class="btn btn-primary w-full">Checkout <i class="fa fa-arrow-right"></i></button>
+    </div>
+  </aside>
+
+  <!-- ─── TOAST ─────────────────────────────────────────────── -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────── -->
+  <footer id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#">NΞO<span>N</span></a>
+        <p>Wear the future.<br/>Own the moment.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Men's Collection</a></li>
+          <li><a href="#">Women's Collection</a></li>
+          <li><a href="#">Kids' Collection</a></li>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col newsletter-col">
+        <h4>Stay Connected</h4>
+        <p>Get early access to drops, offers & editorials.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com" />
+          <button class="btn btn-primary">Join</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 NΞON. All rights reserved.</p>
+      <p>Made with <span class="accent">✦</span> for the future.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
